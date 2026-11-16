@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rencontre-avec-la-compagnie-des-auteurs-clodoald-202611281500@sortir-
+ saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+SUMMARY:Rencontre avec la Compagnie des auteurs clodoaldiens
+LOCATION:Librairie Les Cyclades\, 80\, bd de la République\, 92210 Saint
+ -Cloud
+DESCRIPTION:Présentation du nouvel ouvrage collectif de la Compagnie des
+  auteurs clodoaldiens.\nTarif : Tarif non précisé\nhttps://www.saintcl
+ oud.fr/agenda/rencontre-avec-la-compagnie-des-auteurs-clodoaldiens
+URL:https://www.saintcloud.fr/agenda/rencontre-avec-la-compagnie-des-aute
+ urs-clodoaldiens
+END:VEVENT
+END:VCALENDAR

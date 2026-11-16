@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:envoie-ta-lettre-au-pere-noel-20261126@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261217
+SUMMARY:Envoie ta lettre au Père Noël
+LOCATION:Boîtes aux lettres rouges des quartiers\, Dans toute la ville\,
+  92210 Saint-Cloud
+DESCRIPTION:Les enfants déposent leur lettre (avec nom\, prénom et adre
+ sse) dans les boîtes rouges : parvis de l’hôtel de ville\, place du 
+ marché des Avelines\, devant l’église Stella Matutina\, l’école m
+ aternelle du Val d’Or\, le groupe scolaire Fouilleuse\, l’école mat
+ ernelle des Coteaux\, et au jardin des Tourneroches.\nRenseignements au 
+ 01 47 71 53 89 ou à manifestation@saintcloud.fr.\nTarif : Tarif non pr
+ écisé\nhttps://www.saintcloud.fr/agenda/envoie-ta-lettre-au-pere-noel
+URL:https://www.saintcloud.fr/agenda/envoie-ta-lettre-au-pere-noel
+END:VEVENT
+END:VCALENDAR

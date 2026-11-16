@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:les-mercredis-du-so-art-cafe-202611251500@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261125T140000Z
+DTEND:20261125T160000Z
+SUMMARY:Les mercredis du So Art Café
+LOCATION:Le Carré\, So Art Café\, 3 bis\, rue d’Orléans\, 92210 Sain
+ t-Cloud
+DESCRIPTION:Dès 5 ans\, à partir de 15 h. 4 novembre : fabrique ton mar
+ que-page. 18 novembre : Mille éclats\, création d’un photophore. 25 
+ novembre : Le grand départ\, lancement du projet Le grand voyage autour
+  du monde.\nRenseignements sur ecla.net.\nTarif : 1 € avec la carte du
+  So Art Café (10 €)\nhttps://www.ecla.net/en-novembre-2026-au-so-art-
+ cafe/
+URL:https://www.ecla.net/en-novembre-2026-au-so-art-cafe/
+END:VEVENT
+END:VCALENDAR

@@ -9,8 +9,10 @@ DTSTAMP:20261104T150000Z
 DTSTART:20261203T173000Z
 DTEND:20261203T193000Z
 SUMMARY:Apéro Network
-LOCATION:Lieu à confirmer\, 92210 Saint-Cloud
+LOCATION:Restaurant Le Magenta\, 1\, place Magenta\, 92210 Saint-Cloud
 DESCRIPTION:Soirée conviviale des entrepreneurs et acteurs économiques 
- de Saint-Cloud.\nTarif : Tarif non précisé
+ de Saint-Cloud.\nInscription depuis l’agenda de saintcloud.fr.\nTarif 
+ : Tarif non précisé\nhttps://www.saintcloud.fr/agenda/apero-network-7
+URL:https://www.saintcloud.fr/agenda/apero-network-7
 END:VEVENT
 END:VCALENDAR
