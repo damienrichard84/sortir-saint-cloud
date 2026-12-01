@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cinema-dune-troisieme-partie-vo-202612172000@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:Cinéma : Dune : Troisième partie (VO)
+LOCATION:Les 3 Pierrots\, 6\, rue du Mont-Valérien\, 92210 Saint-Cloud
+DESCRIPTION:Sortie nationale. Aussi en VF.\n8 €. Moins de 15 ans : 5 
+ €. Séances du dimanche matin et du lundi après-midi : 5 €. Réserv
+ ation sur cinema3pierrots.fr.\nTarif : 8 €
+END:VEVENT
+END:VCALENDAR

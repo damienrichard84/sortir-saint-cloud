@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cinema-cine-relax-202612121630@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261212T153000Z
+DTEND:20261212T173000Z
+SUMMARY:Cinéma : Ciné Relax
+LOCATION:Les 3 Pierrots\, 6\, rue du Mont-Valérien\, 92210 Saint-Cloud
+DESCRIPTION:Séance inclusive\, accessible aux personnes en situation de 
+ handicap\, en version sous-titrée\, suivie d’un goûter. Le 8 novembr
+ e : Le Corset\, film d’animation de Louis Clichy. Le 12 décembre à 1
+ 6 h 30 : Malika\, l’histoire vraie de Malika Bellaribi\, la « diva de
+ s banlieues ». Films et horaires des séances suivantes à venir.\nRés
+ ervation sur cinema3pierrots.fr. Renseignements : saintcloud@cinerelax.o
+ rg.\nTarif : 4 €\nhttps://www.saintcloud.fr/agenda/cine-relax-malika
+URL:https://www.saintcloud.fr/agenda/cine-relax-malika
+END:VEVENT
+END:VCALENDAR

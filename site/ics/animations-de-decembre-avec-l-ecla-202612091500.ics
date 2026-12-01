@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:animations-de-decembre-avec-l-ecla-202612091500@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261209T140000Z
+DTEND:20261209T160000Z
+SUMMARY:Animations de décembre avec l’ECLA
+LOCATION:Le Carré\, So Art Café\, 3 bis\, rue d’Orléans\, 92210 Sain
+ t-Cloud
+DESCRIPTION:Ateliers créatifs dès 5 ans\, à partir de 15 h. Le 2 : Mon
+  pays imaginaire\, autour de l’exposition Archipel postal. Le 9 : Le g
+ rand voyage autour du monde\, escale en Europe. Le 16 : Ma maison de No
+ ël en 3D.\n1 € par animation avec la carte du So Art Café (10 €). 
+ Renseignements sur ecla.net.\nTarif : 1 €\nhttps://www.ecla.net/en-dec
+ embre-au-so-art-cafe-2026/
+URL:https://www.ecla.net/en-decembre-au-so-art-cafe-2026/
+END:VEVENT
+END:VCALENDAR

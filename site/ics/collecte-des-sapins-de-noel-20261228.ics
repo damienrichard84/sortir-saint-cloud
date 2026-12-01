@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:collecte-des-sapins-de-noel-20261228@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270126
+SUMMARY:Collecte des sapins de Noël
+LOCATION:24 points d’apport volontaire\, Dans toute la ville\, 92210 Sa
+ int-Cloud
+DESCRIPTION:Déposez votre sapin naturel\, non floqué\, sans décoration
+ s ni sac. Sinon\, devant chez vous les lundis à partir de 14 h 30. List
+ e des points sur saintcloud.fr.\nTarif : Gratuit
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:contes-a-ecouter-et-a-manger-202612231430@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Contes à écouter et à manger
+LOCATION:Domaine national de Saint-Cloud\, 1\, avenue de la Grille-d’Ho
+ nneur
+DESCRIPTION:Dès 5 ans. Avec la conteuse Esmé Panchon : L’Oiseau bleu 
+ et La Belle aux cheveux d’or de Madame d’Aulnoy\, puis confection de
+  bonshommes en pain d’épices à emporter.\nGratuit pour les moins de 
+ 18 ans. Inscription obligatoire sur domaine-saint-cloud.fr.\nTarif : De 
+ 7\,50 à 9 €
+END:VEVENT
+END:VCALENDAR

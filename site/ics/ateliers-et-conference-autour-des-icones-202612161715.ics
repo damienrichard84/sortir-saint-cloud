@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ateliers-et-conference-autour-des-icones-202612161715@sortir-saint-cl
+ oud
+DTSTAMP:20261104T150000Z
+DTSTART:20261216T161500Z
+DTEND:20261216T181500Z
+SUMMARY:Ateliers et conférence autour des icônes
+LOCATION:Le Carré\, 3 bis\, rue d’Orléans\, 92210 Saint-Cloud
+DESCRIPTION:De 14 h à 17 h : ateliers manuels pour faire découvrir aux 
+ enfants l’artisanat des icônes. À 17 h 15 : conférence « Les parti
+ cularités orientales de la peinture des icônes et les icônes d’Éth
+ iopie ».\nTarif : Entrée libre\nhttps://www.saintcloud.fr/agenda/parte
+ z-la-rencontre-de-loeuvre-dorient
+URL:https://www.saintcloud.fr/agenda/partez-la-rencontre-de-loeuvre-dorie
+ nt
+END:VEVENT
+END:VCALENDAR

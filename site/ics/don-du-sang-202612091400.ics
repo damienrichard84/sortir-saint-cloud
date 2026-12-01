@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:don-du-sang-202612091400@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261209T130000Z
+DTEND:20261209T180000Z
+SUMMARY:Don du sang
+LOCATION:Le Carré\, 3 bis\, rue d’Orléans\, 92210 Saint-Cloud
+DESCRIPTION:Collecte organisée par le Rotary Club avec l’Établissemen
+ t français du sang. De 18 à 70 ans (65 ans pour un premier don)\, plus
+  de 50 kg\, ne pas venir à jeun\, pièce d’identité avec photo.\nSur
+  rendez-vous sur dondesang.efs.sante.fr.\nTarif : Gratuit\nhttps://www.s
+ aintcloud.fr/agenda/don-du-sang-1
+URL:https://www.saintcloud.fr/agenda/don-du-sang-1
+END:VEVENT
+END:VCALENDAR

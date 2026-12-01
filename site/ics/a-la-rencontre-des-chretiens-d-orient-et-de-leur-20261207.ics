@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a-la-rencontre-des-chretiens-d-orient-et-de-leur-20261207@sortir-sain
+ t-cloud
+DTSTAMP:20261104T150000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261218
+SUMMARY:À la rencontre des chrétiens d’Orient et de leur patrimoine
+LOCATION:Le Carré\, 3 bis\, rue d’Orléans\, 92210 Saint-Cloud
+DESCRIPTION:Exposition de L’Œuvre d’Orient : l’icône\, élément 
+ central de la spiritualité des chrétiens d’Orient\, et photos du pat
+ rimoine. Avec les ateliers d’écriture d’icônes de Saint-Cloud et d
+ e Meudon.\nTarif : Entrée libre\nhttps://www.saintcloud.fr/agenda/parte
+ z-la-rencontre-de-loeuvre-dorient
+URL:https://www.saintcloud.fr/agenda/partez-la-rencontre-de-loeuvre-dorie
+ nt
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cinema-billie-a-la-croisee-des-mondes-vf-202612211415@sortir-saint-cl
+ oud
+DTSTAMP:20261104T150000Z
+DTSTART:20261221T131500Z
+DTEND:20261221T151500Z
+SUMMARY:Cinéma : Billie\, à la croisée des mondes (VF)
+LOCATION:Les 3 Pierrots\, 6\, rue du Mont-Valérien\, 92210 Saint-Cloud
+DESCRIPTION:Au programme du cinéma en décembre.\n8 €. Moins de 15 ans
+  : 5 €. Séances du dimanche matin et du lundi après-midi : 5 €. R
+ éservation sur cinema3pierrots.fr.\nTarif : 8 €
+END:VEVENT
+END:VCALENDAR

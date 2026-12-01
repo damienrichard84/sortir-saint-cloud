@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grand-jeu-des-vitrines-de-noel-20261201@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270107
+SUMMARY:Grand jeu des vitrines de Noël
+LOCATION:Chez les commerçants participants\, 92210 Saint-Cloud
+DESCRIPTION:Retrouvez les 30 figurines du soldat Casse-Noisette cachées 
+ dans les vitrines décorées et associez chacune à son commerce. Bullet
+ ins et urnes chez les commerçants et à l’hôtel de ville\, jusqu’a
+ u 6 janvier ; tirage au sort en janvier.\nRèglement sur saintcloud.fr.\
+ nTarif : Gratuit
+END:VEVENT
+END:VCALENDAR

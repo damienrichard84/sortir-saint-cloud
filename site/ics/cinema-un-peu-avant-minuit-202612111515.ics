@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cinema-un-peu-avant-minuit-202612111515@sortir-saint-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261211T141500Z
+DTEND:20261211T160500Z
+SUMMARY:Cinéma : Un peu avant minuit
+LOCATION:Les 3 Pierrots\, 6\, rue du Mont-Valérien\, 92210 Saint-Cloud
+DESCRIPTION:De Nicolas Pariser\, 1 h 50. Léo\, 49 ans\, apprend la mort 
+ de son père biologique.\n8 €. Moins de 15 ans : 5 €. Séances du di
+ manche matin et du lundi après-midi : 5 €. Réservation sur cinema3pi
+ errots.fr.\nTarif : 8 €
+END:VEVENT
+END:VCALENDAR

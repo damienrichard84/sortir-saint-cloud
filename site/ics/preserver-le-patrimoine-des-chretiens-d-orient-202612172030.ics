@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sortir a Saint-Cloud//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:preserver-le-patrimoine-des-chretiens-d-orient-202612172030@sortir-sa
+ int-cloud
+DTSTAMP:20261104T150000Z
+DTSTART:20261217T193000Z
+DTEND:20261217T213000Z
+SUMMARY:Préserver le patrimoine des chrétiens d’Orient
+LOCATION:Crypte de l’église Stella Matutina\, 68\, avenue du Maréchal
+ -Foch\, 92210 Saint-Cloud
+DESCRIPTION:Conférence de Mgr Hugues de Woillemont\, directeur général
+  de L’Œuvre d’Orient.\nTarif : Entrée libre\nhttps://www.saintclou
+ d.fr/agenda/partez-la-rencontre-de-loeuvre-dorient
+URL:https://www.saintcloud.fr/agenda/partez-la-rencontre-de-loeuvre-dorie
+ nt
+END:VEVENT
+END:VCALENDAR
